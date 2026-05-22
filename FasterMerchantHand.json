@@ -1,0 +1,11 @@
+{
+  "id": "FasterMerchantHand",
+  "name": "FasterMerchantHand",
+  "author": "Shlowpoke",
+  "description": "Makes the merchant's hand move away much faster when not hovering shop items.",
+  "version": "v0.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
