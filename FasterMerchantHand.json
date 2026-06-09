@@ -4,7 +4,7 @@
   "author": "Shlowpoke",
   "description": "Makes the merchant's hand only linger for 0.25 seconds instead of 2 seconds.",
   "version": "v1.0.1",
-  "has_pck": false,
+  "has_pck": true,
   "has_dll": true,
   "dependencies": [],
   "affects_gameplay": false
