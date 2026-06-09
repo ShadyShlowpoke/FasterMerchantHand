@@ -9,6 +9,7 @@ Reduces the delay before the merchant's hand returns to its idle position after 
 ### Prerequisites
 
 - .NET SDK 9.0
+- Godot 4.5.1 mono (`Godot_v4.5.1-stable_mono_win64.exe`)
 - Slay the Spire 2 installed via Steam
 
 ### Setup
@@ -28,8 +29,14 @@ This will:
    C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2\mods\FasterMerchantHand\
    ```
 
+To also export the `.pck` (required for the mod image to display in the settings screen), run from the project directory:
+```
+dotnet publish
+```
+This drives Godot headlessly to export the `.pck` to the mods folder — do **not** publish from within the Godot editor. Use this method after making any changes to Godot files to update the `.pck`
+
 **IMPORTANT — Never build from within Godot:**
-Opening `project.godot` in the Godot editor is fine for scene editing, but building/running from Godot will corrupt the `.csproj`. Always build using `dotnet build` from the project directory.
+Opening `project.godot` in the Godot editor is fine for scene editing, but building/running from Godot will corrupt the `.csproj`. Always build using `dotnet build` or `dotnet publish` from the project directory.
 
 ### Dependencies
 
@@ -41,9 +48,10 @@ Opening `project.godot` in the Godot editor is fine for scene editing, but build
 ## Testing
 
 1. Build the solution (`dotnet build`)
-2. Launch Slay the Spire 2
-3. Enable FasterMerchantHand mod in settings (running any active mods creates a separate save file)
-4. Visit a shop and hover over items — the merchant's hand should return to idle quickly after unhovering
+2. Export the Godot assets (`dotnet publish`) — required on first build and after any changes to Godot files
+3. Launch Slay the Spire 2
+4. Enable FasterMerchantHand mod in settings (running any active mods creates a separate save file)
+5. Visit a shop and hover over items — the merchant's hand should return to idle quickly after unhovering
 
 ## Viewing Logs
 
